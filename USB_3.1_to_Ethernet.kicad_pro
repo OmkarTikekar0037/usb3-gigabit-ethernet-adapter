@@ -525,7 +525,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.0762,
+        "track_width": 0.1016,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -537,7 +537,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.75,
+        "track_width": 0.254,
         "tuning_profile": ""
       },
       {
@@ -546,7 +546,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
+        "track_width": 0.381,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -579,14 +579,14 @@
         "tuning_profile": ""
       },
       {
-        "clearance": 0.25,
+        "clearance": 0.15,
         "diff_pair_gap": 0.32004,
         "diff_pair_width": 0.1143,
         "name": "HS_usb3",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 12,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.1143,
         "tuning_profile": ""
       },
       {
@@ -608,7 +608,7 @@
         "tuning_profile": ""
       },
       {
-        "clearance": 0.1778,
+        "clearance": 0.15,
         "name": "RGMII_tx_rx",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 8,
@@ -758,7 +758,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "Gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -1193,7 +1193,7 @@
         "uuid": "b00c1253-ab18-4b3e-8546-134ebc6e3f42"
       }
     ],
-    "used_designators": "U7",
+    "used_designators": "U5,U7,Y3-4,P1,USB1,J2-3,#PWR2,#PWR27,#PWR30-32",
     "variants": []
   },
   "sheets": [
