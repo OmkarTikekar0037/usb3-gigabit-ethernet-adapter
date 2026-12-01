@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.375,
-          "width": 0.5
+          "height": 0.26,
+          "width": 0.84
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -537,7 +537,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.254,
+        "track_width": 0.4,
         "tuning_profile": ""
       },
       {
@@ -546,27 +546,29 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.381,
+        "track_width": 0.199898,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
       },
       {
-        "clearance": 0.15,
+        "clearance": 0.2,
         "name": "EEPROM",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.15,
+        "track_width": 0.2,
         "tuning_profile": ""
       },
       {
         "clearance": 0.3,
+        "diff_pair_gap": 0.20066,
+        "diff_pair_width": 0.19812,
         "name": "ETH_MDI",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 10,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.18,
+        "track_width": 0.19812,
         "tuning_profile": ""
       },
       {
@@ -580,13 +582,13 @@
       },
       {
         "clearance": 0.15,
-        "diff_pair_gap": 0.32004,
-        "diff_pair_width": 0.1143,
+        "diff_pair_gap": 0.20066,
+        "diff_pair_width": 0.25146,
         "name": "HS_usb3",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 12,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1143,
+        "track_width": 0.25146,
         "tuning_profile": ""
       },
       {
@@ -604,7 +606,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 9,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.18,
+        "track_width": 0.29972,
         "tuning_profile": ""
       },
       {
@@ -613,7 +615,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 8,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1524,
+        "track_width": 0.29972,
         "tuning_profile": ""
       },
       {
@@ -640,7 +642,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 11,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.25146,
         "tuning_profile": ""
       },
       {
@@ -649,7 +651,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 1.4,
+        "track_width": 0.6,
         "tuning_profile": ""
       }
     ],
@@ -750,6 +752,30 @@
       {
         "netclass": "EEPROM",
         "pattern": "/CLK|/CS|/DI|/DO"
+      },
+      {
+        "netclass": "HS_usb3",
+        "pattern": "/Power section/STDA_SSRX-"
+      },
+      {
+        "netclass": "HS_usb3",
+        "pattern": "/Power section/STDA_SSRX+"
+      },
+      {
+        "netclass": "HS_usb3",
+        "pattern": "/Power section/STDA_SSTX+"
+      },
+      {
+        "netclass": "HS_usb3",
+        "pattern": "/Power section/STDA_SSTX-"
+      },
+      {
+        "netclass": "HS_usb3",
+        "pattern": "SSRX-"
+      },
+      {
+        "netclass": "ETH_MDI",
+        "pattern": "/A_+|/A_-|/B_+|/B_-|/C_+|/C_-|/D_+|/D_-"
       }
     ]
   },
@@ -1193,7 +1219,7 @@
         "uuid": "b00c1253-ab18-4b3e-8546-134ebc6e3f42"
       }
     ],
-    "used_designators": "U5,U7,Y3-4,P1,USB1,J2-3,#PWR2,#PWR27,#PWR30-32",
+    "used_designators": "J2,#PWR20",
     "variants": []
   },
   "sheets": [
