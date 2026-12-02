@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.26,
-          "width": 0.84
+          "height": 0.3,
+          "width": 0.9
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -150,7 +150,7 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.38,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.1524,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -532,21 +532,21 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.1992,
+        "clearance": 0.1524,
         "name": "1v2_pwr",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.4,
+        "track_width": 0.1524,
         "tuning_profile": ""
       },
       {
-        "clearance": 0.1992,
+        "clearance": 0.1524,
         "name": "3v3_pwr",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.199898,
+        "track_width": 0.1524,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3
@@ -572,7 +572,7 @@
         "tuning_profile": ""
       },
       {
-        "clearance": 0.1992,
+        "clearance": 0.1524,
         "name": "GND",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
@@ -646,12 +646,12 @@
         "tuning_profile": ""
       },
       {
-        "clearance": 0.3,
+        "clearance": 0.1524,
         "name": "usb_vbus",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.6,
+        "track_width": 0.1524,
         "tuning_profile": ""
       }
     ],
@@ -1219,7 +1219,7 @@
         "uuid": "b00c1253-ab18-4b3e-8546-134ebc6e3f42"
       }
     ],
-    "used_designators": "J2,#PWR20",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

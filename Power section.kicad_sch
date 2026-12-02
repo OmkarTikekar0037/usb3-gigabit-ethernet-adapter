@@ -160,173 +160,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:FerriteBead_Small"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "FB"
-				(at 1.905 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "FerriteBead_Small"
-				(at 1.905 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at -1.778 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Ferrite bead, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "L ferrite bead inductor filter"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "FerriteBead_Small_0_1"
-				(polyline
-					(pts
-						(xy -1.8288 0.2794) (xy -1.1176 1.4986) (xy 1.8288 -0.2032) (xy 1.1176 -1.4224) (xy -1.8288 0.2794)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.889) (xy 0 1.2954)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 -0.7874)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "FerriteBead_Small_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -3986,6 +3819,16 @@
 	)
 	(wire
 		(pts
+			(xy 79.502 40.64) (xy 79.502 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b166571-efb8-4842-abd7-ea7b6bc7ddf3")
+	)
+	(wire
+		(pts
 			(xy 100.33 69.85) (xy 109.22 69.85)
 		)
 		(stroke
@@ -4046,7 +3889,7 @@
 	)
 	(wire
 		(pts
-			(xy 89.662 45.72) (xy 92.202 45.72)
+			(xy 89.662 45.72) (xy 102.362 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4103,6 +3946,16 @@
 			(type default)
 		)
 		(uuid "499c8c1d-8fd5-426c-b9d5-ac975b970060")
+	)
+	(wire
+		(pts
+			(xy 78.486 45.72) (xy 78.486 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cea343a-d83d-483a-bcd8-4e7b7b2e6b5f")
 	)
 	(wire
 		(pts
@@ -4176,7 +4029,7 @@
 	)
 	(wire
 		(pts
-			(xy 89.662 43.18) (xy 92.202 43.18)
+			(xy 89.662 43.18) (xy 102.362 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4193,16 +4046,6 @@
 			(type default)
 		)
 		(uuid "6dad09c0-23ca-4e40-8e11-bc7ec8b2c3ff")
-	)
-	(wire
-		(pts
-			(xy 99.822 45.72) (xy 102.362 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73403f4b-22d5-42da-9dc5-5d172cc2194a")
 	)
 	(wire
 		(pts
@@ -4236,17 +4079,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.486 40.64) (xy 78.486 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cfad862-4383-4370-a24c-ebbc8c1e6a4c")
-	)
-	(wire
-		(pts
-			(xy 53.34 40.64) (xy 78.486 40.64)
+			(xy 53.34 40.64) (xy 79.502 40.64)
 		)
 		(stroke
 			(width 0)
@@ -4476,7 +4309,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 38.1) (xy 69.85 38.1)
+			(xy 59.69 38.1) (xy 84.582 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4496,7 +4329,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 43.18) (xy 79.502 43.18)
+			(xy 53.34 43.18) (xy 78.486 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4523,16 +4356,6 @@
 			(type default)
 		)
 		(uuid "e5718fcc-fb27-4899-b928-ee4deb8d27d8")
-	)
-	(wire
-		(pts
-			(xy 74.93 38.1) (xy 84.582 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e94054d8-3920-4c95-adce-532ed927382d")
 	)
 	(wire
 		(pts
@@ -4563,16 +4386,6 @@
 			(type default)
 		)
 		(uuid "f8e4f05f-d4bb-45ad-89c2-7c384b1acea7")
-	)
-	(wire
-		(pts
-			(xy 99.822 43.18) (xy 102.362 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdad208f-6d21-49bc-bf6e-773c95a5c113")
 	)
 	(label "DN"
 		(at 56.642 40.64 0)
@@ -4664,16 +4477,6 @@
 		)
 		(uuid "49a6fcac-b5e8-4960-bf48-70ed2600d1a3")
 	)
-	(label "_N"
-		(at 89.662 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4f492900-982d-4820-aaa9-9cdf5a9d4cf6")
-	)
 	(label "STDA_SSRX-"
 		(at 53.34 48.26 0)
 		(effects
@@ -4693,16 +4496,6 @@
 			(justify left bottom)
 		)
 		(uuid "59a05224-9827-48b9-9f1d-0d42e076c765")
-	)
-	(label "_P"
-		(at 89.662 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5bf400f9-45a4-40d5-9f38-0ba1b2357c32")
 	)
 	(label "STDA_SSRX+"
 		(at 226.822 53.086 180)
@@ -5927,85 +5720,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 96.012 43.18 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "64db81f4-cebb-46a3-8c06-cf625ff0b6f1")
-		(property "Reference" "R4"
-			(at 93.726 40.894 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "27R"
-			(at 99.568 40.894 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 96.012 44.958 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.012 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 96.012 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0c519148-a57d-498c-a6fc-ff447e33e00a")
-		)
-		(pin "1"
-			(uuid "023795ba-f711-4792-8267-bf5b7df288cd")
-		)
-		(instances
-			(project "USB_3.1_to_Ethernet"
-				(path "/b00c1253-ab18-4b3e-8546-134ebc6e3f42/f3eed1fe-b26b-43be-93b7-52b7c59d4eab"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 67.564 62.992 90)
 		(unit 1)
@@ -6481,85 +6195,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 96.012 45.72 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "adfe8b9e-0c04-4f3d-be5e-128d02c60f42")
-		(property "Reference" "R5"
-			(at 93.726 48.006 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "27R"
-			(at 99.568 47.752 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 96.012 47.498 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.012 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 96.012 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c2a696fe-79dd-424f-8217-c8f11ab7fedf")
-		)
-		(pin "1"
-			(uuid "710624a0-35c5-4763-9548-0d9e66464d42")
-		)
-		(instances
-			(project "USB_3.1_to_Ethernet"
-				(path "/b00c1253-ab18-4b3e-8546-134ebc6e3f42/f3eed1fe-b26b-43be-93b7-52b7c59d4eab"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:LED")
 		(at 115.062 56.642 90)
 		(unit 1)
@@ -6644,86 +6279,6 @@
 			(project "USB_3.1_to_Ethernet"
 				(path "/b00c1253-ab18-4b3e-8546-134ebc6e3f42/f3eed1fe-b26b-43be-93b7-52b7c59d4eab"
 					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:FerriteBead_Small")
-		(at 72.39 38.1 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c5405fe6-bea0-48be-b76e-324d5e48c92d")
-		(property "Reference" "FB1"
-			(at 69.088 36.068 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "FerriteBead_Small"
-			(at 72.3519 34.036 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 72.39 39.878 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Ferrite bead, small symbol"
-			(at 72.39 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "582cce8d-d481-4749-bb69-a7ea4dfb4353")
-		)
-		(pin "2"
-			(uuid "103bd193-beea-4da1-bae1-f0c29f49215b")
-		)
-		(instances
-			(project "USB_3.1_to_Ethernet"
-				(path "/b00c1253-ab18-4b3e-8546-134ebc6e3f42/f3eed1fe-b26b-43be-93b7-52b7c59d4eab"
-					(reference "FB1")
 					(unit 1)
 				)
 			)
